@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #333;
+}
+
+/* En-tête */
+
+header {
+    background-color: #172554;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* Accueil */
+
+.accueil {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #dbeafe;
+}
+
+.accueil h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.accueil span {
+    color: #2563eb;
+}
+
+.accueil p {
+    margin: 20px auto;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Sections */
+
+section:not(.accueil) {
+    padding: 60px 10%;
+}
+
+section h2 {
+    color: #172554;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contenu {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000010;
+    max-width: 800px;
+    margin: auto;
+}
+
+.contenu h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.contenu p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+/* Pied de page */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .accueil h1 {
+        font-size: 27px;
+    }
+}
+section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+section.accueil {
+    opacity: 1;
+    transform: none;
+}
+.photo-profil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 20px;
+}
